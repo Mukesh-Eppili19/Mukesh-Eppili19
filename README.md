@@ -34,7 +34,7 @@
 
 ###
 
-<p align="left">I'm Mukesh from India<br><br>- 🔭 I’m working as Software Engineer Intern<br>- 📚 I'm currently learning Backend Development , Machine Learning<br>- ⚡ In my free time I do Reading Blogs , Spend time with my Family</p>
+<p align="left">I'm Mukesh from India<br><br>- 🔭 I’m working as Software Engineer<br>- 📚 I'm currently learning Backend Development , Machine Learning<br>- ⚡ In my free time I do Reading Blogs , Spend time with my Family</p>
 
 ###
 
